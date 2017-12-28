@@ -1,2 +1,2 @@
-Welcome to the vue_music wiki!
-#2017-12-28 遇到第一个难度，jsonp跨域函数的封装以及es6的使用，比如 Promise()，还有启用ESLint代码风格检查工具后，以前一些不标准的的写法就会报错，例如多分好，少空格，还有得知了js的JavaScript encodeURIComponent() 函数 把字符串作为 URI 组件进行编码。URI和URL的区别
+Welcome to the vue_music wiki! 
+2017-12-28 遇到第一个难度，jsonp跨域函数的封装以及es6的使用，比如 Promise()，还有启用ESLint代码风格检查工具后，以前一些不标准的的写法就会报错，例如多分好，少空格，还有得知了js的JavaScript encodeURIComponent() 函数 把字符串作为 URI 组件进行编码。URI和URL的区别
